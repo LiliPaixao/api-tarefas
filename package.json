@@ -1,0 +1,16 @@
+{
+  "name": "api-tarefas",
+  "version": "1.0.0",
+  "description": "API REST de gerenciamento de tarefas",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
